@@ -1,0 +1,120 @@
+<svg viewBox="0 0 520 560" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" width="520" height="560">
+<rect width="520" height="560" fill="#FFD23F">
+</rect>
+<polygon points="81,92 99,92 110,500 -30,500" fill="#FFFFFF" opacity="0.6">
+</polygon>
+<polygon points="191,92 209,92 320,500 180,500" fill="#D6246E" opacity="0.55">
+</polygon>
+<polygon points="311,92 329,92 340,500 200,500" fill="#FFFFFF" opacity="0.6">
+</polygon>
+<polygon points="421,92 439,92 550,500 410,500" fill="#D6246E" opacity="0.55">
+</polygon>
+<rect x="20" y="66" width="480" height="16" fill="#0E0E10">
+</rect>
+<rect x="70" y="78" width="40" height="26" rx="6" fill="#0E0E10">
+</rect>
+<circle cx="90" cy="104" r="10" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3">
+</circle>
+<rect x="180" y="78" width="40" height="26" rx="6" fill="#0E0E10">
+</rect>
+<circle cx="200" cy="104" r="10" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3">
+</circle>
+<rect x="300" y="78" width="40" height="26" rx="6" fill="#0E0E10">
+</rect>
+<circle cx="320" cy="104" r="10" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3">
+</circle>
+<rect x="410" y="78" width="40" height="26" rx="6" fill="#0E0E10">
+</rect>
+<circle cx="430" cy="104" r="10" fill="#FFFFFF" stroke="#0E0E10" stroke-width="3">
+</circle>
+<rect x="131" y="271" width="12" height="12" fill="#4CC9F0" stroke="#0E0E10" stroke-width="2" transform="rotate(69 137 277)">
+</rect>
+<rect x="478" y="274" width="14" height="14" fill="#D6246E" stroke="#0E0E10" stroke-width="2" transform="rotate(60 485 281)">
+</rect>
+<rect x="16" y="352" width="14" height="14" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2" transform="rotate(60 23 359)">
+</rect>
+<rect x="129" y="169" width="12" height="12" fill="#0E0E10" stroke="#0E0E10" stroke-width="2" transform="rotate(60 135 175)">
+</rect>
+<rect x="337" y="340" width="14" height="14" fill="#4CC9F0" stroke="#0E0E10" stroke-width="2" transform="rotate(19 344 347)">
+</rect>
+<rect x="87" y="342" width="14" height="14" fill="#0E0E10" stroke="#0E0E10" stroke-width="2" transform="rotate(66 94 349)">
+</rect>
+<rect x="17" y="291" width="14" height="14" fill="#4CC9F0" stroke="#0E0E10" stroke-width="2" transform="rotate(8 24 298)">
+</rect>
+<rect x="31" y="197" width="12" height="12" fill="#FFFFFF" stroke="#0E0E10" stroke-width="2" transform="rotate(3 37 203)">
+</rect>
+<rect x="314" y="304" width="12" height="12" fill="#0E0E10" stroke="#0E0E10" stroke-width="2" transform="rotate(49 320 310)">
+</rect>
+<rect x="382" y="325" width="10" height="10" fill="#0E0E10" stroke="#0E0E10" stroke-width="2" transform="rotate(73 387 330)">
+</rect>
+<rect x="459" y="213" width="10" height="10" fill="#D6246E" stroke="#0E0E10" stroke-width="2" transform="rotate(12 464 218)">
+</rect>
+<rect x="263" y="175" width="14" height="14" fill="#0E0E10" stroke="#0E0E10" stroke-width="2" transform="rotate(33 270 182)">
+</rect>
+<rect x="447" y="197" width="14" height="14" fill="#0E0E10" stroke="#0E0E10" stroke-width="2" transform="rotate(53 454 204)">
+</rect>
+<rect x="189" y="256" width="14" height="14" fill="#0E0E10" stroke="#0E0E10" stroke-width="2" transform="rotate(74 196 263)">
+</rect>
+<rect x="128" y="351" width="12" height="12" fill="#D6246E" stroke="#0E0E10" stroke-width="2" transform="rotate(43 134 357)">
+</rect>
+<rect x="320" y="291" width="14" height="14" fill="#4CC9F0" stroke="#0E0E10" stroke-width="2" transform="rotate(89 327 298)">
+</rect>
+<g opacity="0.4">
+<line x1="103" y1="457" x2="89" y2="359" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<line x1="137" y1="457" x2="156" y2="388" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<rect x="96" y="429" width="48" height="206" rx="24" fill="#0E0E10">
+</rect>
+<circle cx="120" cy="412" r="16" fill="#0E0E10">
+</circle>
+<line x1="245" y1="443" x2="222" y2="372" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<line x1="279" y1="443" x2="291" y2="343" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<rect x="238" y="415" width="48" height="206" rx="24" fill="#0E0E10">
+</rect>
+<circle cx="262" cy="398" r="16" fill="#0E0E10">
+</circle>
+<line x1="385" y1="455" x2="361" y2="364" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<line x1="419" y1="455" x2="442" y2="365" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<rect x="378" y="427" width="48" height="206" rx="24" fill="#0E0E10">
+</rect>
+<circle cx="402" cy="410" r="16" fill="#0E0E10">
+</circle>
+</g>
+<line x1="42" y1="504" x2="12" y2="406" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<line x1="82" y1="504" x2="112" y2="406" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<rect x="34" y="472" width="56" height="240" rx="28" fill="#0E0E10">
+</rect>
+<circle cx="62" cy="452" r="19" fill="#0E0E10">
+</circle>
+<line x1="170" y1="488" x2="154" y2="374" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<line x1="210" y1="488" x2="232" y2="408" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<rect x="162" y="456" width="56" height="240" rx="28" fill="#0E0E10">
+</rect>
+<circle cx="190" cy="436" r="19" fill="#0E0E10">
+</circle>
+<line x1="310" y1="500" x2="284" y2="418" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<line x1="350" y1="500" x2="364" y2="384" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<rect x="302" y="468" width="56" height="240" rx="28" fill="#0E0E10">
+</rect>
+<circle cx="330" cy="448" r="19" fill="#0E0E10">
+</circle>
+<line x1="438" y1="486" x2="410" y2="380" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<line x1="478" y1="486" x2="504" y2="382" stroke="#0E0E10" stroke-width="12" stroke-linecap="round">
+</line>
+<rect x="430" y="454" width="56" height="240" rx="28" fill="#0E0E10">
+</rect>
+<circle cx="458" cy="434" r="19" fill="#0E0E10">
+</circle>
+</svg>
