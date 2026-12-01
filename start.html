@@ -1,114 +1,202 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Uhool — Festas, shows e festivais</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;900&amp;family=Karla:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <link href="css/styles.css" rel="stylesheet">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Uhool — Festas, shows e festivais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;900&amp;family=Karla:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#top"
+          ><img src="images/logo.svg" alt="Uhool" width="86" height="34"
+        /></a>
+        <nav class="header__nav" aria-label="Principal">
+          <a href="#recursos">Recursos</a>
+          <a href="#como">Como funciona</a>
+          <a href="https://uhool-client.onrender.com/entrar">Entrar</a>
+          <a
+            class="btn btn--accent btn--small"
+            href="https://uhool-client.onrender.com/criar-conta"
+            >CRIAR CONTA</a
+          >
+        </nav>
+      </div>
+    </header>
 
-  <header class="header">
-    <div class="container header__inner">
-      <a class="logo" href="#top"><img src="images/logo.svg" alt="Uhool" width="86" height="34"></a>
-      <nav class="header__nav" aria-label="Principal">
-        <a href="#recursos">Recursos</a>
-        <a href="#como">Como funciona</a>
-        <a href="#entrar">Entrar</a>
-        <a class="btn btn--accent btn--small" href="#criar">CRIAR CONTA</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-
-    <section class="hero" id="top">
-      <div class="hero__content">
-        <div class="hero__inner">
-          <p class="hero__eyebrow">Festas / Shows / Festivais</p>
-          <h1 class="hero__title">SOLTA O UHOOL!</h1>
-          <p class="hero__text">Crie seu evento, venda ingressos online e controle a entrada pelo celular. Sem enrolação.</p>
-          <a class="btn btn--accent" id="criar" href="#criar">CRIAR MINHA CONTA</a>
+    <main>
+      <section class="hero" id="top">
+        <div class="hero__content">
+          <div class="hero__inner">
+            <p class="hero__eyebrow">Festas / Shows / Festivais</p>
+            <h1 class="hero__title">SOLTA O UHOOL!</h1>
+            <p class="hero__text">
+              Crie seu evento, venda ingressos online e controle a entrada pelo
+              celular. Sem enrolação.
+            </p>
+            <a
+              class="btn btn--accent"
+              id="criar"
+              href="https://uhool-client.onrender.com/criar-conta"
+              >CRIAR MINHA CONTA</a
+            >
+          </div>
         </div>
+        <div class="hero__media">
+          <img
+            class="hero__image"
+            src="images/hero-stage.svg"
+            alt="Palco com holofotes iluminando uma plateia de braços erguidos"
+          />
+        </div>
+      </section>
+
+      <div class="marquee">
+        FESTAS / SHOWS / FESTIVAIS / BALADAS / RAVES ... E MUITO MAIS!
       </div>
-      <div class="hero__media">
-        <img class="hero__image" src="images/hero-stage.svg" alt="Palco com holofotes iluminando uma plateia de braços erguidos">
+
+      <section class="features container" id="recursos">
+        <h2 class="section-title features__title">
+          TUDO PARA O SEU EVENTO DAR CERTO
+        </h2>
+        <p class="features__subtitle">
+          Menos planilha, menos fila, mais tempo para cuidar da festa.
+        </p>
+        <div class="features__grid">
+          <article class="features__card">
+            <svg
+              class="features__icon"
+              width="44"
+              height="44"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="square"
+              aria-hidden="true"
+            >
+              <path d="M4 6h16v4a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4z"></path>
+              <path d="M14 6v12" stroke-dasharray="2 2"></path>
+            </svg>
+            <h3 class="features__card-title">Ingressos online</h3>
+            <p class="features__card-text">
+              Lotes, cupons e vários tipos de ingresso. Venda 24 horas por dia.
+            </p>
+          </article>
+          <article class="features__card">
+            <svg
+              class="features__icon"
+              width="44"
+              height="44"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="square"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+              <path d="M14 14h3v3h-3zM20 14v.01M14 20h3M20 17v4"></path>
+            </svg>
+            <h3 class="features__card-title">Check-in rápido</h3>
+            <p class="features__card-text">
+              QR Code lido pela câmera do celular. A fila anda e a equipe
+              agradece.
+            </p>
+          </article>
+          <article class="features__card">
+            <svg
+              class="features__icon"
+              width="44"
+              height="44"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="square"
+              aria-hidden="true"
+            >
+              <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path>
+            </svg>
+            <h3 class="features__card-title">Painel ao vivo</h3>
+            <p class="features__card-text">
+              Vendas e público em tempo real, no celular ou no computador.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="how-it-works" id="como">
+        <div class="container">
+          <h2 class="section-title how-it-works__title">Como funciona</h2>
+          <ol class="how-it-works__steps">
+            <li class="how-it-works__step">
+              <span class="how-it-works__number" aria-hidden="true">1</span>
+              <div>
+                <h3 class="how-it-works__step-title">Crie</h3>
+                <p class="how-it-works__step-text">
+                  Cadastre data, local e atrações. A página do evento já nasce
+                  pronta.
+                </p>
+              </div>
+            </li>
+            <li class="how-it-works__step">
+              <span class="how-it-works__number" aria-hidden="true">2</span>
+              <div>
+                <h3 class="how-it-works__step-title">Venda</h3>
+                <p class="how-it-works__step-text">
+                  Divulgue o link e deixe o público comprar em poucos toques.
+                </p>
+              </div>
+            </li>
+            <li class="how-it-works__step">
+              <span class="how-it-works__number" aria-hidden="true">3</span>
+              <div>
+                <h3 class="how-it-works__step-title">Receba</h3>
+                <p class="how-it-works__step-text">
+                  Valide a entrada na porta e veja a pista enchendo em tempo
+                  real.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="create-account-banner container">
+        <div class="create-account-banner__box">
+          <h2 class="section-title create-account-banner__title">
+            Bora criar o seu primeiro evento?
+          </h2>
+          <p class="create-account-banner__text">
+            Crie sua conta no Uhool e coloque o evento no ar.
+          </p>
+          <a
+            class="btn btn--pink"
+            href="https://uhool-client.onrender.com/criar-conta"
+            >CRIAR MINHA CONTA</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span class="logo"
+          ><img src="images/logo.svg" alt="Uhool" width="65" height="26"
+        /></span>
+        <span>© 2026 Uhool. Todos os direitos reservados.</span>
       </div>
-    </section>
-
-    <div class="marquee">FESTAS / SHOWS / FESTIVAIS / BALADAS / RAVES ... E MUITO MAIS!</div>
-
-    <section class="features container" id="recursos">
-      <h2 class="section-title features__title">TUDO PARA O SEU EVENTO DAR CERTO</h2>
-      <p class="features__subtitle">Menos planilha, menos fila, mais tempo para cuidar da festa.</p>
-      <div class="features__grid">
-        <article class="features__card">
-          <svg class="features__icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 6h16v4a2 2 0 0 0 0 4v4H4v-4a2 2 0 0 0 0-4z"></path><path d="M14 6v12" stroke-dasharray="2 2"></path></svg>
-          <h3 class="features__card-title">Ingressos online</h3>
-          <p class="features__card-text">Lotes, cupons e vários tipos de ingresso. Venda 24 horas por dia.</p>
-        </article>
-        <article class="features__card">
-          <svg class="features__icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><path d="M14 14h3v3h-3zM20 14v.01M14 20h3M20 17v4"></path></svg>
-          <h3 class="features__card-title">Check-in rápido</h3>
-          <p class="features__card-text">QR Code lido pela câmera do celular. A fila anda e a equipe agradece.</p>
-        </article>
-        <article class="features__card">
-          <svg class="features__icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg>
-          <h3 class="features__card-title">Painel ao vivo</h3>
-          <p class="features__card-text">Vendas e público em tempo real, no celular ou no computador.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="how-it-works" id="como">
-      <div class="container">
-        <h2 class="section-title how-it-works__title">Como funciona</h2>
-        <ol class="how-it-works__steps">
-          <li class="how-it-works__step">
-            <span class="how-it-works__number" aria-hidden="true">1</span>
-            <div>
-              <h3 class="how-it-works__step-title">Crie</h3>
-              <p class="how-it-works__step-text">Cadastre data, local e atrações. A página do evento já nasce pronta.</p>
-            </div>
-          </li>
-          <li class="how-it-works__step">
-            <span class="how-it-works__number" aria-hidden="true">2</span>
-            <div>
-              <h3 class="how-it-works__step-title">Venda</h3>
-              <p class="how-it-works__step-text">Divulgue o link e deixe o público comprar em poucos toques.</p>
-            </div>
-          </li>
-          <li class="how-it-works__step">
-            <span class="how-it-works__number" aria-hidden="true">3</span>
-            <div>
-              <h3 class="how-it-works__step-title">Receba</h3>
-              <p class="how-it-works__step-text">Valide a entrada na porta e veja a pista enchendo em tempo real.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="create-account-banner container">
-      <div class="create-account-banner__box">
-        <h2 class="section-title create-account-banner__title">Bora criar o seu primeiro evento?</h2>
-        <p class="create-account-banner__text">Crie sua conta no Uhool e coloque o evento no ar.</p>
-        <a class="btn btn--pink" href="#criar">CRIAR MINHA CONTA</a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span class="logo"><img src="images/logo.svg" alt="Uhool" width="65" height="26"></span>
-      <span>© 2026 Uhool. Todos os direitos reservados.</span>
-    </div>
-  </footer>
-
-</body>
+    </footer>
+  </body>
 </html>
