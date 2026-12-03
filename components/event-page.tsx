@@ -11,6 +11,7 @@ import {
 import { resolveHeroBackground } from "@/lib/events/hero-background";
 import { CANCELLATION_POLICY } from "@/lib/events/policy";
 import type { PublicEvent, PublicTicketType } from "@/lib/events/types";
+import { mapEmbedUrl } from "@/lib/maps";
 import { APP_URL, SITE_URL } from "@/lib/site";
 
 /** schema.org Event, so search engines can show the event's date and prices. */
@@ -220,7 +221,7 @@ export function EventPageView({ event, preview = false }: Props) {
               <iframe
                 className="event-card__map"
                 title={`Mapa: ${fullAddress}`}
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed`}
+                src={mapEmbedUrl(mapQuery)}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
