@@ -7,6 +7,9 @@ import type { CSSProperties } from "react";
  *
  * This module is the single source for the palette and the patterns: the
  * manager app should use the same definitions for its picker and preview.
+ *
+ * uhool-server stores and validates the same ids
+ * (src/database/entities/event-page-theme.ts): keep both lists in step.
  */
 
 /* --------------------------------------------------------------------------
