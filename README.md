@@ -1,51 +1,82 @@
 # Uhool website
 
-Static website for Uhool, in Brazilian Portuguese. Plain HTML and CSS, with no
-JavaScript, dependencies or build step.
+Public website for Uhool, in Brazilian Portuguese: the marketing pages and the
+public page of each event. Built with Next.js (App Router) and TypeScript. The
+styles are one global stylesheet, with no CSS framework.
 
-## Pages
+The event manager app is a separate project (`../uhool-client`).
 
-| File | Page |
-|---|---|
-| `index.html` | "Em breve..." (coming soon) page: the centered logo on a black background |
-| `start.html` | Landing page |
+## Running
+
+Requires Node 24 and pnpm.
+
+```sh
+pnpm install
+pnpm dev        # http://localhost:3000
+pnpm build      # production build
+pnpm start      # serve the production build
+pnpm typecheck
+```
+
+## Routes
+
+| Route | File | Page |
+|---|---|---|
+| `/` | `app/page.tsx` | "Em breve..." (coming soon) page |
+| `/start` | `app/start/page.tsx` | Landing page |
+| `/evento/[slug]` | `app/evento/[slug]/page.tsx` | Public page of one event |
+
+`/index.html` and `/start.html`, the old static addresses, redirect to `/` and
+`/start`.
 
 The coming soon page links to the landing page through an invisible strip along
-its bottom edge. The link is also hidden from keyboard and screen reader users.
-It is not access control: anyone who reads the source or knows the address can
-open `start.html`.
+its bottom edge. It is not access control: anyone who knows the address can
+open `/start`.
 
-## Viewing locally
+## Event pages
 
-Open `index.html` or `start.html` in a browser. An internet connection is needed
-to load the fonts from Google Fonts; without it, a fallback font is used.
+`/evento/[slug]` is rendered on the server, so link previews (WhatsApp,
+Instagram) and search engines see the event's title, description, Open Graph
+tags and a schema.org `Event` (JSON-LD).
+
+Event data comes from `getPublicEvent(slug)` in `lib/events/api.ts`:
+
+- While `EVENTS_API_URL` is unset, it reads the sample events in
+  `lib/events/mock.ts`: try `/evento/festival-sol-nascente`.
+- When it is set, it calls `GET {EVENTS_API_URL}/public/events/{slug}` on
+  uhool-server, which should return a `PublicEvent` (`lib/events/types.ts`) or
+  404. Responses are cached for 60 seconds and tagged `event:{slug}`.
+
+Private events (`visibility: "private"`) can be opened by link but are always
+`noindex`. The event description is rendered as HTML, so the API must return it
+sanitized.
+
+## Environment variables
+
+| Variable | Default | Use |
+|---|---|---|
+| `NEXT_PUBLIC_APP_URL` | `https://uhool-client.onrender.com` | Manager app, for the "Entrar" and "Criar conta" links |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.uhool.com.br` | Canonical and Open Graph URLs |
+| `EVENTS_API_URL` | unset (mock data) | uhool-server base URL |
 
 ## Structure
 
 ```
-index.html              Coming soon page
-start.html              Landing page
-css/styles.css          Styles for both pages
-images/logo.svg         White logo
-images/hero-stage.svg   Landing page hero illustration
+app/layout.tsx          Root layout: fonts, default metadata, global CSS
+app/globals.css         All styles
+app/page.tsx            Coming soon page
+app/start/page.tsx      Landing page
+app/evento/[slug]/      Event page and its 404 page
+components/             Site header and footer
+lib/site.ts             Site and app URLs
+lib/events/             Event types, API client, mock data, formatters
+public/images/          Logo and hero illustration
 ```
-
-## Landing page blocks
-
-| Block | Class | Anchor |
-|---|---|---|
-| Header | `.header` | |
-| Hero | `.hero` | `#top` |
-| Tagline strip | `.marquee` | |
-| Features | `.features` | `#recursos` |
-| How it works | `.how-it-works` | `#como` |
-| Create account banner | `.create-account-banner` | |
-| Footer | `.footer` | |
 
 ## Styles
 
-`css/styles.css` is ordered as variables, base, shared components, one section
-per block (including the coming soon page) and responsive rules.
+`app/globals.css` is ordered as variables, base, shared components, one section
+per block, and responsive rules.
 
 - **Naming:** `block__element` for parts of a block (`.hero__title`) and
   `block--modifier` for variants (`.btn--pink`).
@@ -53,14 +84,18 @@ per block (including the coming soon page) and responsive rules.
   (`.btn--accent`, `.btn--pink`, `.btn--small`).
 - **Design tokens:** colors, fonts, border and main spacing values are CSS
   variables in `:root`.
-- **Breakpoint:** at 860px and below, the three-column grids become one column
-  and the tagline strip wraps.
+- **Breakpoint:** 860px.
+
+## Deployment
+
+GitHub Pages cannot run this site, because event pages are rendered on request.
+Deploy it to a Node host (for example Vercel, or a Render web service with
+`pnpm install && pnpm build` and `pnpm start`), then point `www.uhool.com.br`
+there and delete `CNAME`, which only GitHub Pages uses.
 
 ## Before launch
 
-- [ ] Remove `<meta name="robots" content="noindex, nofollow">` from each page
-      that search engines should list. Both pages currently have it.
-- [ ] Decide which page is served as `index.html`, and remove the hidden link if
-      it is no longer needed. If the landing page is renamed, update the link.
-- [ ] Set the real sign-up and login URLs in `start.html`. The `#criar` links
-      only point to the hero button, and `#entrar` has no target.
+- [ ] Remove `robots: { index: false, follow: false }` from `app/layout.tsx` so
+      search engines can list the site and public events.
+- [ ] Decide which page is served at `/`, and remove the hidden link if it is no
+      longer needed.
