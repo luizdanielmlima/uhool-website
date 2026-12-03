@@ -167,6 +167,29 @@ const isHeroColor = (value: unknown): value is HeroColor =>
 const isPatternId = (value: unknown): value is PatternId =>
   typeof value === "string" && Object.hasOwn(HERO_PATTERNS, value);
 
+/**
+ * Reads a background setting from untrusted input (such as a preview link),
+ * keeping only known types and ids. Anything else gives null.
+ */
+export function parseHeroBackground(value: unknown): HeroBackground | null {
+  if (typeof value !== "object" || value === null) return null;
+  const setting = value as Record<string, unknown>;
+  switch (setting.type) {
+    case "image-blur":
+      return { type: "image-blur" };
+    case "color":
+      return isHeroColor(setting.color)
+        ? { type: "color", color: setting.color }
+        : null;
+    case "pattern":
+      return isPatternId(setting.pattern) && isHeroColor(setting.color)
+        ? { type: "pattern", pattern: setting.pattern, color: setting.color }
+        : null;
+    default:
+      return null;
+  }
+}
+
 export type ResolvedHeroBackground = {
   /** Show the event's photo, blurred, behind the hero. */
   blurredImage: boolean;

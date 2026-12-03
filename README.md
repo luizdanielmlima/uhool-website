@@ -51,6 +51,16 @@ Private events (`visibility: "private"`) can be opened by link but are always
 `noindex`. The event description is rendered as HTML, so the API must return it
 sanitized.
 
+### Preview (`/previa`)
+
+The manager app's "Pré-visualizar" button opens `/previa?d=<payload>`: the
+draft event, base64url-encoded JSON in the link, rendered with the same layout
+as `/evento/[slug]` plus a "pré-visualização" banner. Nothing is saved. The
+format and its checks are in `lib/events/preview.ts`. Anyone can write such a
+link, so every field is validated and size-limited, the description is shown as
+escaped text, and the page is always `noindex`. The event photo is not included,
+because it only exists in the organizer's browser until there is an API.
+
 ### Hero background
 
 The organizer chooses the event hero's background (`heroBackground`):

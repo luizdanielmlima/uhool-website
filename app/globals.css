@@ -730,3 +730,18 @@ a {
   font-size: 26px;
   font-weight: 900;
 }
+
+/* ==========================================================================
+   Preview banner (/previa)
+   ========================================================================== */
+.event-preview-banner {
+  margin: 0;
+  padding: 12px var(--space-side);
+  background: var(--color-yellow);
+  border-bottom: var(--border);
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+}
