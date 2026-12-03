@@ -1,3 +1,5 @@
+import type { HeroBackground } from "./hero-background";
+
 /**
  * The public view of an event, as the website receives it.
  *
@@ -31,6 +33,8 @@ export type PublicEvent = {
   /** HTML from the manager app's rich text editor. Must arrive sanitized. */
   description: string | null;
   photoUrl: string | null;
+  /** Hero background chosen by the organizer; null means the default. */
+  heroBackground: HeroBackground | null;
   startsAt: string | null;
   endsAt: string | null;
   timeZone: string;

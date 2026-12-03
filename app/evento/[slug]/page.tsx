@@ -11,6 +11,7 @@ import {
   formatShortDateTime,
   summarize,
 } from "@/lib/events/format";
+import { resolveHeroBackground } from "@/lib/events/hero-background";
 import { CANCELLATION_POLICY } from "@/lib/events/policy";
 import type { PublicEvent, PublicTicketType } from "@/lib/events/types";
 import { APP_URL, SITE_URL } from "@/lib/site";
@@ -121,6 +122,7 @@ export default async function EventPage({ params }: Props) {
       ? `${event.latitude},${event.longitude}`
       : fullAddress;
   const showMap = !event.isOnline && Boolean(mapQuery);
+  const hero = resolveHeroBackground(event.heroBackground, Boolean(event.photoUrl));
 
   return (
     <>
@@ -131,12 +133,15 @@ export default async function EventPage({ params }: Props) {
           type="application/ld+json"
           // "<" is escaped so the event's text cannot close the script tag.
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(eventJsonLd(event)).replace(/</g, "\u003c"),
+            __html: JSON.stringify(eventJsonLd(event)).replace(/</g, "\\" + "u003c"),
           }}
         />
 
-        <section className="event-hero">
-          {event.photoUrl && (
+        <section
+          className={`event-hero event-hero--text-${hero.textTone}${hero.lightOutline ? " event-hero--outline-light" : ""}`}
+          style={hero.style}
+        >
+          {hero.blurredImage && event.photoUrl && (
             <div
               className="event-hero__backdrop"
               style={{ backgroundImage: `url("${event.photoUrl}")` }}

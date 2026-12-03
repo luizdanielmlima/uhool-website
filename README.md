@@ -51,6 +51,22 @@ Private events (`visibility: "private"`) can be opened by link but are always
 `noindex`. The event description is rendered as HTML, so the API must return it
 sanitized.
 
+### Hero background
+
+The organizer chooses the event hero's background (`heroBackground`):
+
+- `{ type: "image-blur" }`: the event photo, blurred and darkened (the default).
+  Without a photo, it falls back to pink.
+- `{ type: "color", color }`: a solid color from the curated palette.
+- `{ type: "pattern", pattern, color }`: one of 12 CSS patterns over a palette
+  color.
+
+The palette and patterns are defined once, in `lib/events/hero-background.ts`.
+Each color sets its own text tone (light or dark), so text stays readable. Only
+known ids are applied; unknown values fall back to the default. Run `pnpm dev`
+and open `/dev/fundos` to see every combination. That page returns 404 in
+production.
+
 ## Environment variables
 
 | Variable | Default | Use |

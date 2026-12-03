@@ -400,12 +400,57 @@ a {
 }
 
 /* Hero: event facts on the left, event image and share button on the right */
+/* Background color and pattern come from lib/events/hero-background.ts,
+   through --hero-base and inline background-image */
 .event-hero {
   position: relative;
   overflow: hidden;
-  background: var(--color-pink);
+  background-color: var(--hero-base, var(--color-pink));
   color: var(--color-white);
   border-bottom: var(--border);
+}
+
+.event-hero--text-dark {
+  color: var(--color-black);
+}
+
+.event-hero--text-dark .hero__eyebrow {
+  color: var(--color-white);
+}
+
+.event-hero--text-dark .event-hero__map-link {
+  color: var(--color-black);
+}
+
+/* Very dark backgrounds (black): white outlines, so borders and shadows show */
+.event-hero--outline-light {
+  border-top: 3px solid var(--color-white);
+}
+
+.event-hero--outline-light .hero__eyebrow {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.event-hero--outline-light .btn,
+.event-hero--outline-light .event-hero__card {
+  border-color: var(--color-white);
+}
+
+.event-hero--outline-light .btn {
+  box-shadow: 8px 8px 0 var(--color-white);
+}
+
+.event-hero--outline-light .event-hero__share {
+  box-shadow: 5px 5px 0 var(--color-white);
+}
+
+.event-hero--outline-light .event-hero__card {
+  box-shadow: 10px 10px 0 var(--color-white);
+}
+
+.event-hero--outline-light .btn:hover {
+  box-shadow: 0 0 0 var(--color-white);
 }
 
 /* The event's own image, blurred and darkened behind the hero */
@@ -633,4 +678,55 @@ a {
   .marquee {
     white-space: normal;
   }
+}
+
+/* ==========================================================================
+   Hero backgrounds preview (/dev/fundos, development only)
+   ========================================================================== */
+.bg-preview {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 48px var(--space-side);
+}
+
+.bg-preview__heading {
+  margin: 40px 0 12px;
+  font-size: 20px;
+}
+
+.bg-preview__heading code {
+  font-size: 14px;
+  text-transform: none;
+}
+
+.bg-preview__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.bg-preview__item {
+  margin: 0;
+  font-size: 14px;
+}
+
+.bg-preview__tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 112px;
+  height: 80px;
+  background-color: var(--hero-base);
+  border: var(--border);
+  color: var(--color-white);
+}
+
+.bg-preview__tile.event-hero--text-dark {
+  color: var(--color-black);
+}
+
+.bg-preview__sample {
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 900;
 }
