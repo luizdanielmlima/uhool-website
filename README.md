@@ -84,7 +84,7 @@ production.
 | `NEXT_PUBLIC_APP_URL` | `https://uhool-client.onrender.com` | Manager app, for the "Entrar" and "Criar conta" links |
 | `NEXT_PUBLIC_SITE_URL` | `https://www.uhool.com.br` | Canonical and Open Graph URLs |
 | `EVENTS_API_URL` | unset (mock data) | uhool-server base URL |
-| `NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY` | unset (keyless embed) | Google Maps Embed API key for the event map; restrict it to the site's domains |
+| `NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY` | unset (keyless embed) | Google Maps Embed API key for the event map; restrict it to the site's domains. See [docs/google-maps.md](docs/google-maps.md) |
 
 ## Structure
 
