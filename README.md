@@ -115,10 +115,17 @@ per block, and responsive rules.
 
 ## Deployment
 
-GitHub Pages cannot run this site, because event pages are rendered on request.
-Deploy it to a Node host (for example Vercel, or a Render web service with
-`pnpm install && pnpm build` and `pnpm start`), then point `www.uhool.com.br`
-there and delete `CNAME`, which only GitHub Pages uses.
+The site runs as a Render web service defined in `render.yaml`, deployed from
+`main`. GitHub Pages cannot run it, because event pages are rendered on request.
+
+`www.uhool.com.br` is the service's custom domain, and Render redirects
+`uhool.com.br` to it. DNS is at Registro.br (no AAAA records, since Render is
+IPv4 only):
+
+| Name    | Type  | Value                        |
+| ------- | ----- | ---------------------------- |
+| `www`   | CNAME | `uhool-website.onrender.com` |
+| (apex)  | A     | `216.24.57.1`                |
 
 ## Before launch
 
